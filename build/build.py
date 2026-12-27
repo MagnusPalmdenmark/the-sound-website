@@ -74,7 +74,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:locale" content="{'da_DK' if lang == 'da' else 'en_GB'}">
 <meta property="og:locale:alternate" content="{'en_GB' if lang == 'da' else 'da_DK'}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#121110">
+<meta name="theme-color" content="#e9e4da">
 <link rel="icon" href="{b}favicon.ico" sizes="48x48">
 <link rel="icon" href="{b}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{b}apple-touch-icon.png">

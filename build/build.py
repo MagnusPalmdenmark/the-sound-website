@@ -34,7 +34,8 @@ def base(frm):
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '</script>'
 
 ORG = {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'THE SOUND', 'url': SITE + '/', 'logo': SITE + '/img/logo.png',
-       'description': 'THE SOUND is a collection of printed guidebooks about places. Book one: North Zealand, Denmark.'}
+       'description': 'THE SOUND is a collection of printed guidebooks about places. Book one: North Zealand, Denmark.',
+       'sameAs': ['https://www.instagram.com/thesound/']}
 
 def crumbs_ld(items):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(items)]}
@@ -132,7 +133,7 @@ def footer(lang, here, home=False):
     <nav class="foot-nav" aria-label="{'Sider' if lang == 'da' else 'Pages'}">
       <div><p>{u['guides']}</p><ul><li><a href="{rel(here, path('nz', lang))}">{u['nz']}</a></li>{towns}</ul></div>
       <div><p>{u['journal']}</p><ul><li><a href="{rel(here, path('car', lang))}">{ARTICLES['car'][lang]['h1']}</a></li><li><a href="{rel(here, path('choose', lang))}">{ARTICLES['choose'][lang]['h1']}</a></li></ul></div>
-      <div><p>THE SOUND</p><ul><li><a href="{rel(here, path('home', lang))}">{u['home']}</a></li><li><a href="{rel(here, path('hosts', lang))}">{u['hosts']}</a></li><li><a href="{rel(here, path('home', o))}" hreflang="{o}" lang="{o}" data-lang-link="{o}">{u['lang']}</a></li></ul></div>
+      <div><p>THE SOUND</p><ul><li><a href="{rel(here, path('home', lang))}">{u['home']}</a></li><li><a href="{rel(here, path('hosts', lang))}">{u['hosts']}</a></li><li><a href="{rel(here, path('home', o))}" hreflang="{o}" lang="{o}" data-lang-link="{o}">{u['lang']}</a></li><li><a href="https://www.instagram.com/thesound/" rel="me noopener" target="_blank">Instagram @thesound</a></li></ul></div>
     </nav>
     <p class="foot-about">{u['foot']}</p>
     <div class="foot-row"><span>© THE SOUND</span><span>thesound.dk</span>{top}</div>
